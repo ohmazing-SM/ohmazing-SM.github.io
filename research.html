@@ -125,6 +125,8 @@
         .evidence-viewer[hidden] { display: none !important; }
         .evidence-viewer iframe { display: block; width: 100%; height: min(700px, 75vh); min-height: 320px; border: 1px solid var(--border-color); border-radius: 8px; background: #fff; }
 </style>
+<link rel="stylesheet" href="mobile-menu.css"/>
+<script defer src="mobile-menu.js"></script>
 </head>
 <body>
 <header>
@@ -140,28 +142,26 @@
 <article class="project-item">
 <div class="project-header">
 <h2 class="project-title">TBD</h2>
-<span class="project-date">2026.12 – 2027.02</span>
+<span class="project-date">From 2027.01</span>
 </div>
 <p class="project-role">Lab Internship</p>
 <div class="project-lab">Graduate School of Semiconductor Technology, KAIST</div>
 <div class="project-advisor">Advisor: <a class="prof-link" href="https://ftfl.kaist.ac.kr/" target="_blank" rel="noopener noreferrer">Prof. Sung Gap Im</a></div>
 <span class="project-status">Upcoming</span>
-<ul class="project-bullets">
-<li>Specific project details TBD; expected to focus on initiated chemical vapor deposition (iCVD) processes.</li>
-</ul>
 </article>
 <article class="project-item">
 <div class="project-header">
-<h2 class="project-title">Machine Learning-Based Process Optimization of Custom Dip-Coated Quantum Dot Thin Films</h2>
-<span class="project-date">2026.09 – Present</span>
+<h2 class="project-title">Surface Characterization and Machine Learning-Based Roughness Prediction of Dip-Coated InP Quantum Dot Thin Films</h2>
+<span class="project-date">2026.09 – 2026.12</span>
 </div>
 <p class="project-role">Undergraduate Research Project</p>
 <div class="project-lab">Department of Chemical and Biomolecular Engineering, Sogang University</div>
 <div class="project-advisor">Advisor: <a class="prof-link" href="https://sites.google.com/view/mskanggroup/home" target="_blank" rel="noopener noreferrer">Prof. Moon-Sung Kang</a></div>
-<span class="project-status">In Progress</span>
 <ul class="project-bullets">
-<li>Developing a linear dip-coating system using an actuator, an Arduino-based controller, and custom 3D-printed modular jigs to precisely control dip-coating parameters, including withdrawal speed, substrate angle, dwell time, drying time, and bath temperature.</li>
-<li>Formulating a Latin Hypercube Sampling (LHS) experimental protocol for colloidal quantum dot (cQD) deposition, with plans to optimize process parameters and minimize AFM surface roughness via machine learning regression (in progress).</li>
+<li>Co-designed an Arduino-controlled dip-coater with a stepper motor and lead screw for precise control of substrate withdrawal speed.</li>
+<li>Fabricated InP quantum dot thin films under 18 experimental conditions by solvent type, quantum dot concentration, and withdrawal speed.</li>
+<li>Developed a Python analysis pipeline to quantify nanoscale surface roughness and characterize film morphology across 1,120 regions extracted from AFM height maps.</li>
+<li>Evaluated four regression models (Ridge, KRR, RF, and SVR) for predicting surface roughness using leave-one-out and leave-one-solvent-out cross-validation.</li>
 </ul>
 </article>
 <article class="project-item">
@@ -200,8 +200,8 @@
 <div class="project-lab">Department of Biological Sciences, Sogang University</div>
 <div class="project-advisor">Advisor: <a class="prof-link" href="http://www.photoreceptor.co.kr" rel="noopener noreferrer" target="_blank">Prof. Kwang-Hwan Jung</a></div>
 <ul class="project-bullets">
-<li>Quantified thermodynamic binding affinities (Kd, ΔH) and molecular interaction between HeR and TcR using Isothermal Titration Calorimetry.</li>
-<li>Engineered a synthetic transcriptional gene circuit by inserting a constitutive Helix-Turn-Helix (HTH) promoter upstream of the TcR promoter to modulate TcR-mediated repression.</li>
+<li>Measured HeR-TcR binding affinity (Kd) and enthalpy (ΔH) by isothermal titration calorimetry (ITC).</li>
+<li>Engineered a TcR-regulated gene circuit using constitutive Anderson promoters BBa_J23119 and BBa_J23106.</li>
 </ul>
 </article>
 </section>

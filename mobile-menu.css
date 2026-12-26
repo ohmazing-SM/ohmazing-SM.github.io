@@ -1,0 +1,70 @@
+/* The script enables this layout only at the site's phone breakpoint. */
+header.mobile-nav nav {
+    position: relative;
+    flex-direction: row;
+    gap: .75rem;
+    padding: .4rem 1.25rem;
+}
+
+.mobile-menu-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: .55rem;
+    min-height: 44px;
+    padding: 0 .6rem;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    background: var(--card-bg);
+    color: var(--primary-color);
+    font: inherit;
+    font-weight: 600;
+    font-size: .9rem;
+    cursor: pointer;
+}
+
+.mobile-menu-toggle span,
+.mobile-menu-toggle span::before,
+.mobile-menu-toggle span::after {
+    display: block;
+    width: 1rem;
+    height: 2px;
+    border-radius: 2px;
+    background: currentColor;
+}
+.mobile-menu-toggle span { position: relative; }
+.mobile-menu-toggle span::before,
+.mobile-menu-toggle span::after { content: ""; position: absolute; left: 0; }
+.mobile-menu-toggle span::before { transform: translateY(-5px); }
+.mobile-menu-toggle span::after { transform: translateY(5px); }
+.mobile-menu-toggle[aria-expanded="true"] { color: var(--accent-color); }
+.mobile-menu-toggle[aria-expanded="true"] span { background: transparent; }
+.mobile-menu-toggle[aria-expanded="true"] span::before { transform: rotate(45deg); }
+.mobile-menu-toggle[aria-expanded="true"] span::after { transform: rotate(-45deg); }
+
+header.mobile-nav .nav-links { display: none; }
+header.mobile-nav.menu-open { z-index: 1101; }
+header.mobile-nav.menu-open .nav-links {
+    display: block;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    width: 100%;
+    max-height: calc(100vh - 3.75rem);
+    max-height: calc(100dvh - 3.75rem);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    background: var(--card-bg);
+    border-block: 1px solid var(--border-color);
+    box-shadow: 0 6px 12px rgba(15, 23, 42, .08);
+    text-align: left;
+}
+header.mobile-nav .nav-links a {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    padding: .5rem 1.25rem;
+    font-size: .95rem;
+    outline-offset: -3px;
+}
+header.mobile-nav .nav-links a.active { background: #eff6ff; }
