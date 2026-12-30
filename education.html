@@ -60,6 +60,7 @@
         .capability-group h4 { padding-left: 0.65rem; border-left: 3px solid var(--accent-color); }
         .skill-list { padding-left: 1.15rem; font-size: 0.88rem; color: #475569; }
         .skill-list li { padding-left: 0.12rem; margin-bottom: 0.32rem; }
+        [aria-labelledby="molecular-title"] .skill-list li { text-wrap: pretty; }
         .skill-list li:last-child { margin-bottom: 0; }
         .skill-list li::marker { color: var(--text-muted); font-size: 0.8em; }
         .nano-placeholder { padding: 1rem 1.2rem; border: 1px dashed #cbd5e1; border-radius: 8px; color: #64748b; background: #f8fafc; font-size: 0.88rem; }
@@ -198,9 +199,46 @@
 <section aria-labelledby="molecular-title" class="field-section">
 <div class="field-heading">
 <span aria-hidden="true" class="field-number">01</span>
-<h3 class="field-title" id="molecular-title">Molecular Biology</h3>
+<h3 class="field-title" id="molecular-title">Biological Sciences</h3>
 </div>
-<div class="capability-grid"><div class="capability-group"><h4>Gene &amp; Genome Engineering</h4><ul class="skill-list"><li>Gene Cloning</li><li>PCR</li><li>RT-qPCR (<i>C</i><sub>q</sub> Analysis; 2<sup>−ΔΔ<i>C</i><sub>q</sub></sup> Method)</li><li>RNA Extraction &amp; cDNA Synthesis</li><li>Transformation</li><li>Primer Designing</li><li>Genomic Integration (Knock-In/Out)</li><li>Plasmid Preparation</li><li>Agroinfiltration (<i>A. tumefaciens</i>)</li></ul></div><div class="capability-group"><h4>Cell Culture &amp; Bioprocessing</h4><ul class="skill-list"><li>Flask-scale Culture</li><li>Fermenter-scale Culture</li><li>Mammalian Cell Subculture</li><li>Mammalian Cell Transfection (PEI-mediated, HEK293T)</li></ul></div><div class="capability-group"><h4>Protein &amp; Cellular Analysis</h4><ul class="skill-list"><li>Protein Purification</li><li>Enzyme Kinetics Assay</li><li>Protein Quantification (Bradford / Lowry Assays)</li><li>Western Blotting</li><li>Immunocytochemistry</li><li>Fluorescence Microscopy</li><li>Lipid Extraction &amp; Thin-Layer Chromatography</li></ul></div><div class="capability-group"><h4>Animal Experiments</h4><ul class="skill-list"><li><i lang="la">In vivo</i> Mouse Handling</li><li>Intraperitoneal Glucose Tolerance Test (ipGTT)</li><li>Mouse Dissection &amp; Tissue Harvesting</li></ul></div></div>
+<div class="capability-grid">
+  <div class="capability-group">
+    <h4>Molecular Genetics</h4>
+    <ul class="skill-list">
+      <li>Gene Cloning &amp; Genomic Integration</li>
+      <li>PCR &amp; RT-qPCR</li>
+      <li>Transformation, Transfection &amp; Agroinfiltration</li>
+      <li>Reporter Gene Assays</li>
+    </ul>
+  </div>
+  <div class="capability-group">
+    <h4>Microbiology &amp; Cell Culture</h4>
+    <ul class="skill-list">
+      <li>Microbial Culture &amp; Fermentation</li>
+      <li>Mammalian &amp; Plant Cell Culture</li>
+      <li>Biofilm &amp; Exopolysaccharide Analysis</li>
+      <li>Bacteriophage Activity Assays</li>
+    </ul>
+  </div>
+  <div class="capability-group">
+    <h4>Protein &amp; Lipid Analysis</h4>
+    <ul class="skill-list">
+      <li>Affinity &amp; Size-Exclusion Chromatography</li>
+      <li>SDS-PAGE &amp; Western Blotting</li>
+      <li>Protein Quantification &amp; Enzyme Kinetics</li>
+      <li>Lipid Analysis by Thin-Layer Chromatography</li>
+    </ul>
+  </div>
+  <div class="capability-group">
+    <h4>Cell Imaging &amp; Animal Studies</h4>
+    <ul class="skill-list">
+      <li>Immunocytochemistry</li>
+      <li>Fluorescence Microscopy</li>
+      <li>Mouse Handling &amp; Tissue Collection</li>
+      <li>Glucose Tolerance Testing</li>
+    </ul>
+  </div>
+</div>
 </section>
 <section aria-labelledby="nano-title" class="field-section">
 <div class="field-heading">
@@ -213,14 +251,24 @@
 <section aria-labelledby="shared-title" class="field-section shared-section">
 <h3 class="field-title" id="shared-title">Shared Laboratory &amp; Computational Tools</h3>
 <div class="capability-grid shared-tools-grid">
-<div class="capability-group"><h4>General Laboratory Methods</h4><ul class="skill-list"><li>Liquid-Liquid Extraction</li><li>Volumetric Titration</li></ul></div>
-<div class="capability-group"><h4>Biological Sequence, Structure &amp; Prediction Tools</h4><ul class="skill-list"><li>Benchling</li><li>RFdiffusion</li><li>Boltz-2</li><li>AlphaFold3</li><li>Subcellular Localization Prediction (DeepLoc 2.0, WoLF PSORT, TargetP 2.0)</li></ul></div>
-<div class="capability-group"><h4>Bioimage Analysis</h4><ul class="skill-list"><li>ImageJ</li></ul></div>
-<div class="capability-group"><h4>Productivity &amp; Automation</h4><ul class="skill-list"><li>Excel VBA</li></ul></div>
+  <div class="capability-group">
+    <h4>Bioinformatics &amp; Protein Modeling</h4>
+    <ul class="skill-list">
+      <li>Benchling</li>
+      <li>RFdiffusion, AlphaFold 3 &amp; Boltz-2</li>
+    </ul>
+  </div>
+  <div class="capability-group">
+    <h4>Image Analysis &amp; Automation</h4>
+    <ul class="skill-list">
+      <li>ImageJ</li>
+      <li>Excel VBA</li>
+    </ul>
+  </div>
 </div>
 <details class="equipment-panel">
 <summary>Analytical Instruments &amp; Laboratory Equipment <span class="summary-hint">View instruments and models</span></summary>
-<div class="capability-grid equipment-grid"><div class="capability-group"><h4>Molecular &amp; Cellular Workflows</h4><ul class="equipment-list"><li data-original-label="PCR Thermal Cycler (Bio-Rad, T100)"><span class="equipment-name">PCR Thermal Cycler</span><span class="equipment-model">Bio-Rad · T100</span></li><li data-original-label="Gel Electrophoresis System (Advance, One)"><span class="equipment-name">Gel Electrophoresis System</span><span class="equipment-model">Advance · One</span></li><li data-original-label="Gel Imaging System (VILBER, BIO-PRINT)"><span class="equipment-name">Gel Imaging System</span><span class="equipment-model">VILBER · BIO-PRINT</span></li><li data-original-label="Electroporation System (Bio-Rad Gene Pulser II)"><span class="equipment-name">Electroporation System</span><span class="equipment-model">Bio-Rad · Gene Pulser II</span></li></ul></div><div class="capability-group"><h4>Analytical Characterization</h4><ul class="equipment-list"><li data-original-label="HPLC (Agilent Technologies, 1100 Series)"><span class="equipment-name">HPLC</span><span class="equipment-model">Agilent Technologies · 1100 Series</span></li><li data-original-label="Microvolume Spectrophotometer (Thermo Scientific, Nanodrop One)"><span class="equipment-name">Microvolume Spectrophotometer</span><span class="equipment-model">Thermo Scientific · Nanodrop One</span></li><li data-original-label="GC (Agilent Technologies, 7890A GC system)"><span class="equipment-name">GC</span><span class="equipment-model">Agilent Technologies · 7890A GC system</span></li><li data-original-label="Isothermal Titration Calorimeter (MicroCal, iTC200)"><span class="equipment-name">Isothermal Titration Calorimeter</span><span class="equipment-model">MicroCal · iTC200</span></li></ul></div><div class="capability-group"><h4>Culture &amp; Sample Preparation</h4><ul class="equipment-list"><li data-original-label="Bench-top Bioreactor (Eppendorf, BioFlo 120)"><span class="equipment-name">Bench-top Bioreactor</span><span class="equipment-model">Eppendorf · BioFlo 120</span></li><li data-original-label="Sonicator (Qsonica, Q-Series)"><span class="equipment-name">Sonicator</span><span class="equipment-model">Qsonica · Q-Series</span></li><li data-original-label="Refrigerated Centrifuges (Hanil Scientific, Combi R515 / Supra 22K)"><span class="equipment-name">Refrigerated Centrifuges</span><span class="equipment-model">Hanil Scientific · Combi R515 / Supra 22K</span></li><li data-original-label="Microcentrifuges (Eppendorf, Centrifuge 5425 R)"><span class="equipment-name">Microcentrifuges</span><span class="equipment-model">Eppendorf · Centrifuge 5425 R</span></li><li data-original-label="Autoclave (Lab Companion)"><span class="equipment-name">Autoclave</span><span class="equipment-model">Lab Companion</span></li></ul></div><div class="capability-group"><h4>General Laboratory Equipment</h4><ul class="equipment-list"><li data-original-label="pH Meter (Mettler Toledo, SevenDirect SD20)"><span class="equipment-name">pH Meter</span><span class="equipment-model">Mettler Toledo · SevenDirect SD20</span></li><li data-original-label="Rotary Evaporator (BUCHI, Rotavapor R-114)"><span class="equipment-name">Rotary Evaporator</span><span class="equipment-model">BUCHI · Rotavapor R-114</span></li></ul></div></div>
+<div class="capability-grid equipment-grid"><div class="capability-group"><h4>Molecular &amp; Cellular Workflows</h4><ul class="equipment-list"><li data-original-label="PCR Thermal Cycler (Bio-Rad, T100)"><span class="equipment-name">PCR Thermal Cycler</span><span class="equipment-model">Bio-Rad · T100</span></li><li data-original-label="Gel Electrophoresis System (Advance, One)"><span class="equipment-name">Gel Electrophoresis System</span><span class="equipment-model">Advance · One</span></li><li data-original-label="Gel Imaging System (VILBER, BIO-PRINT)"><span class="equipment-name">Gel Imaging System</span><span class="equipment-model">VILBER · BIO-PRINT</span></li><li data-original-label="Electroporation System (Bio-Rad Gene Pulser II)"><span class="equipment-name">Electroporation System</span><span class="equipment-model">Bio-Rad · Gene Pulser II</span></li></ul></div><div class="capability-group"><h4>Analytical Characterization</h4><ul class="equipment-list"><li data-original-label="HPLC (Agilent Technologies, 1100 Series)"><span class="equipment-name">HPLC</span><span class="equipment-model">Agilent Technologies · 1100 Series</span></li><li data-original-label="Microvolume Spectrophotometer (Thermo Scientific, Nanodrop One)"><span class="equipment-name">Microvolume Spectrophotometer</span><span class="equipment-model">Thermo Scientific · Nanodrop One</span></li><li data-original-label="GC (Agilent Technologies, 7890A GC system)"><span class="equipment-name">GC</span><span class="equipment-model">Agilent Technologies · 7890A GC system</span></li><li data-original-label="Microplate Reader (Tecan)"><span class="equipment-name">Microplate Reader</span><span class="equipment-model">Tecan</span></li><li data-original-label="Isothermal Titration Calorimeter (MicroCal, iTC200)"><span class="equipment-name">Isothermal Titration Calorimeter</span><span class="equipment-model">MicroCal · iTC200</span></li></ul></div><div class="capability-group"><h4>Culture &amp; Sample Preparation</h4><ul class="equipment-list"><li data-original-label="Bench-top Bioreactor (Eppendorf, BioFlo 120)"><span class="equipment-name">Bench-top Bioreactor</span><span class="equipment-model">Eppendorf · BioFlo 120</span></li><li data-original-label="Sonicator (Qsonica, Q-Series)"><span class="equipment-name">Sonicator</span><span class="equipment-model">Qsonica · Q-Series</span></li><li data-original-label="Refrigerated Centrifuges (Hanil Scientific, Combi R515 / Supra 22K)"><span class="equipment-name">Refrigerated Centrifuges</span><span class="equipment-model">Hanil Scientific · Combi R515 / Supra 22K</span></li><li data-original-label="Microcentrifuges (Eppendorf, Centrifuge 5425 R)"><span class="equipment-name">Microcentrifuges</span><span class="equipment-model">Eppendorf · Centrifuge 5425 R</span></li><li data-original-label="Autoclave (Lab Companion)"><span class="equipment-name">Autoclave</span><span class="equipment-model">Lab Companion</span></li></ul></div><div class="capability-group"><h4>General Laboratory Equipment</h4><ul class="equipment-list"><li data-original-label="pH Meter (Mettler Toledo, SevenDirect SD20)"><span class="equipment-name">pH Meter</span><span class="equipment-model">Mettler Toledo · SevenDirect SD20</span></li><li data-original-label="Rotary Evaporator (BUCHI, Rotavapor R-114)"><span class="equipment-name">Rotary Evaporator</span><span class="equipment-model">BUCHI · Rotavapor R-114</span></li></ul></div></div>
 </details>
 </section>
 </section>
